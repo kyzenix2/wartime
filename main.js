@@ -5,7 +5,7 @@
 // ============================================================
 const CONFIG = {
   CONTRACT_ADDRESS: "0xf64ca2d3860514e3fea787d0aa94dcd9d3beb759",
-  X_URL: "",
+  X_URL: "https://x.com/wartimeth",
   TELEGRAM_URL: ""
 };
 
