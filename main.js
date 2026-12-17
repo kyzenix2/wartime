@@ -4,7 +4,7 @@
 //  Empty social links stay hidden automatically.
 // ============================================================
 const CONFIG = {
-  CONTRACT_ADDRESS: "0xc39f6805baec6907a436f34cacd8c143eb702d60",
+  CONTRACT_ADDRESS: "0xf64ca2d3860514e3fea787d0aa94dcd9d3beb759",
   X_URL: "",
   TELEGRAM_URL: ""
 };
