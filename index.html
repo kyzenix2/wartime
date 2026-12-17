@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wartime ($WARTIME) on Ethereum | peacetime is over. put on the wartime pfp.</title>
+<meta name="description" content="wartime ($WARTIME) on Ethereum. peacetime is over. put on the wartime pfp. we are not selling. hold the line.">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<meta property="og:title" content="wartime ($WARTIME) on Ethereum">
+<meta property="og:description" content="peacetime is over. put on the wartime pfp.">
+<meta property="og:image" content="assets/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/mascot.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-eth" viewBox="0 0 256 417"><path fill="currentColor" fill-opacity=".65" d="M127.9 0 125.2 9.5v275.7l2.7 2.7 127.9-75.6z"/><path fill="currentColor" d="M127.9 0 0 212.3l127.9 75.6V154.2z"/><path fill="currentColor" fill-opacity=".65" d="m127.9 312.2-1.5 1.9v98.2l1.5 4.5L256 236.6z"/><path fill="currentColor" d="M127.9 416.8v-104.6L0 236.6z"/><path fill="currentColor" fill-opacity=".25" d="m127.9 287.9 127.9-75.6-127.9-58.1z"/><path fill="currentColor" fill-opacity=".6" d="m0 212.3 127.9 75.6V154.2z"/></symbol>
+  <symbol id="i-uni" viewBox="0 0 24 24"><path fill="currentColor" d="M19.7 3.2c-1.9.6-3.4-.4-4.1-1.6-.2-.4-.7-.5-1-.2-.5 3.1-2.4 4.4-4.1 5-2 .8-4.5.6-6.1 2.4-1.9 2.1-1.1 5 .3 6.4.2.2.5.2.7 0 .8-.8 1.4-1 2.2-.9 1.5.1 2.4 1.4 2.6 2.7.3 1.6-.5 3.3-2.1 4-.3.1-.4.5-.2.8.6.8 1.6 1.4 2.8 1.5 2.3.3 4.3-1 5.1-3 .8-1.9.4-3.6 1.7-5 1-1.1 2.5-1.3 3.6-1 .3.1.7-.1.7-.4.2-1.5-.5-3-1.7-3.8-.3-.2-.4-.6-.2-.9.6-1 .9-2.3.7-3.6-.2-1-.6-1.9-1.1-2.4-.2-.2-.5-.2-.8 0z"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 8V6.5A2.5 2.5 0 0 0 13.5 4h-7A2.5 2.5 0 0 0 4 6.5v7A2.5 2.5 0 0 0 6.5 16H8" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20h16M7 16v-5M12 16V6M17 16v-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M17.8 3h3.3l-7.2 8.2L22.4 21h-6.6l-5.2-6.8L4.7 21H1.4l7.7-8.8L1.6 3h6.8l4.7 6.2L17.8 3zm-1.2 16h1.8L7.5 4.9H5.6L16.6 19z"/></symbol>
+  <symbol id="i-tg" viewBox="0 0 24 24"><path fill="currentColor" d="M21.6 4.3 18.5 19c-.2 1-.8 1.3-1.7.8l-4.6-3.4-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.7 8.6-7.8c.4-.3-.1-.5-.6-.2L6.8 12.9l-4.6-1.4c-1-.3-1-1 .2-1.5L20.3 3c.8-.3 1.6.2 1.3 1.3z"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 1.5v4M12 18.5v4M1.5 12h4M18.5 12h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5 20 5.5v6c0 5-3.4 8.6-8 10-4.6-1.4-8-5-8-10v-6l8-3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M5 4h13l-2.5 4L18 12H5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="17" cy="9" r="2.6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M17.5 14.6c2.3.3 3.8 2 4.2 4.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 2.5s6.5 7 6.5 11.5a6.5 6.5 0 0 1-13 0C5.5 9.5 12 2.5 12 2.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-helmet" viewBox="0 0 24 24"><path d="M3 14a9 9 0 0 1 18 0v1.5H3V14z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M2 15.5h20M12 5v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M8 18.5c0 1.5 1.8 3 4 3s4-1.5 4-3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 10h18M16 15h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="m6 6 9-3 1.5 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h14m-4-4 4 4-4 4M20 16H6m4-4-4 4 4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="bg" aria-hidden="true"><div class="bg-grid"></div><div class="bg-blood b1"></div><div class="bg-blood b2"></div><div class="bg-scan"></div></div>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="wartime home">
+      <img src="assets/img/mascot.webp" alt="" width="40" height="40">
+      <span>wartime</span>
+      <svg class="eth-mini"><use href="#i-eth"/></svg>
+    </a>
+    <nav class="links" aria-label="Primary">
+      <a href="#intel">Intel</a>
+      <a href="#articles">Articles of War</a>
+      <a href="#warlog">War Log</a>
+      <a href="#token">Token</a>
+      <a href="#buy">How to Buy</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="social icon-btn" data-social="x" hidden aria-label="X"><svg><use href="#i-x"/></svg></a>
+      <a class="social icon-btn" data-social="telegram" hidden aria-label="Telegram"><svg><use href="#i-tg"/></svg></a>
+      <a class="btn btn-red btn-sm" data-buy href="#"><span>Buy $WARTIME</span><svg><use href="#i-arrow"/></svg></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <a href="#intel">Intel</a>
+    <a href="#articles">Articles of War</a>
+    <a href="#warlog">War Log</a>
+    <a href="#token">Token</a>
+    <a href="#buy">How to Buy</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="dot"></span>$WARTIME<span class="sep">/</span><svg class="eth-mini"><use href="#i-eth"/></svg>ETHEREUM</div>
+        <h1 class="title">wartime<svg class="eth-title" aria-hidden="true"><use href="#i-eth"/></svg></h1>
+        <p class="tagline">peacetime is over.<br><span>put on the wartime pfp.</span></p>
+        <p class="lede">The chain is under siege and the timeline is putting on its colors. Wear the bloodied portrait, take your rank, hold the line.</p>
+        <div class="cta-row">
+          <a class="btn btn-red" data-buy href="#"><svg><use href="#i-uni"/></svg><span>Buy on Uniswap</span></a>
+          <a class="btn btn-ghost" data-chart href="#"><svg><use href="#i-chart"/></svg><span>Live Chart</span></a>
+        </div>
+        <div class="ca-box">
+          <div class="ca-label"><svg class="eth-mini"><use href="#i-eth"/></svg>CONTRACT<span class="ca-chain">ERC-20</span></div>
+          <div class="ca-row">
+            <code id="ca-val"></code>
+            <button class="copy" type="button" aria-label="Copy contract address"><svg class="ic-copy"><use href="#i-copy"/></svg><svg class="ic-ok"><use href="#i-check"/></svg><span>Copy</span></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <div class="frame">
+          <span class="corner c-tl"></span><span class="corner c-tr"></span><span class="corner c-bl"></span><span class="corner c-br"></span>
+          <img src="assets/img/mascot.webp" alt="wartime mascot: a soldier in a NO PEACE helmet with blood splatters and the Ethereum diamond" width="500" height="500">
+          <div class="stamp">HOLD<br>THE LINE</div>
+          <div class="hud hud-a"><span class="rec"></span>NO PEACE</div>
+          <div class="hud hud-b">UNIT WT-001</div>
+        </div>
+        <div class="bubble bb-1">put on the<br>wartime pfp</div>
+        <div class="bubble bb-2">and I am<br><b>not selling</b></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track" id="ticker"></div>
+  </div>
+
+  <!-- STATS -->
+  <section class="stats wrap" aria-label="Live market stats">
+    <div class="stats-head">
+      <span class="kicker"><svg class="eth-mini"><use href="#i-eth"/></svg>$WARTIME live on Ethereum</span>
+      <span class="stats-state" id="stats-state">Connecting to Dexscreener</span>
+    </div>
+    <div class="stats-grid">
+      <div class="stat"><div class="s-k">Price</div><div class="s-v" data-stat="price">...</div></div>
+      <div class="stat"><div class="s-k">Market Cap</div><div class="s-v" data-stat="mcap">...</div></div>
+      <div class="stat"><div class="s-k">24h Change</div><div class="s-v" data-stat="chg">...</div></div>
+      <div class="stat"><div class="s-k">Liquidity</div><div class="s-v" data-stat="liq">...</div></div>
+      <div class="stat"><div class="s-k">24h Volume</div><div class="s-v" data-stat="vol">...</div></div>
+    </div>
+  </section>
+
+  <!-- INTEL -->
+  <section class="section" id="intel">
+    <div class="wrap intel-grid">
+      <div class="reveal">
+        <div class="kicker red">Intel file WT-0001</div>
+        <h2>What is<br><em>wartime?</em></h2>
+        <p>"Wartime PFP" is a crypto meme: when things get ugly, you swap your profile picture for the battle-worn one. It started on the timeline in 2023 and came roaring back in 2026, when the call went out again: <strong>put on the wartime pfp.</strong></p>
+        <p>$WARTIME takes that meme to Ethereum. The portrait is bloodied, the helmet reads <strong>NO PEACE</strong>, and the Ethereum diamond hangs in the corner. One glance and you know who is still in the trenches.</p>
+        <div class="quote">
+          <span class="q-mark">"</span>
+          <p>and I am not selling</p>
+          <span class="q-sub">the wartime creed</span>
+        </div>
+      </div>
+      <div class="intel-art reveal">
+        <img src="assets/img/header.webp" alt="wartime banner: peacetime is over. put on the wartime pfp." width="1500" height="500" loading="lazy">
+        <div class="intel-cards">
+          <div class="ic"><svg><use href="#i-helmet"/></svg><b>Wear the colors</b><span>Blood on the portrait, the Ethereum diamond in the corner.</span></div>
+          <div class="ic"><svg><use href="#i-shield"/></svg><b>We do not sell</b><span>Hands stay on the line. Red candles are just artillery.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section class="section alt" id="articles">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker red">Standing orders</div>
+        <h2>Articles of <em>war.</em></h2>
+      </div>
+      <div class="articles">
+        <article class="art reveal"><div class="art-top"><span class="num">I</span><svg><use href="#i-target"/></svg></div><h3>peacetime is over.</h3><p>Drainers, exploits, the long cold of the bear, and now the machines. The chain is under siege. We don't pretend otherwise.</p></article>
+        <article class="art reveal"><div class="art-top"><span class="num">II</span><svg><use href="#i-shield"/></svg></div><h3>we do not sell.</h3><p>Hands stay on the line. Red candles are just artillery, and every dip is a chance to dig in deeper.</p></article>
+        <article class="art reveal"><div class="art-top"><span class="num">III</span><svg><use href="#i-flag"/></svg></div><h3>wear the colors.</h3><p>Every wartime pfp is a flag planted on the timeline. One glance and you know who's in the trenches.</p></article>
+        <article class="art reveal"><div class="art-top"><span class="num">IV</span><svg><use href="#i-users"/></svg></div><h3>nobody fights alone.</h3><p>When one of us gets drained, rugged or ratio'd, the unit shows up. Reply guys are infantry too.</p></article>
+        <article class="art reveal"><div class="art-top"><span class="num">V</span><svg><use href="#i-code"/></svg></div><h3>build in the bunker.</h3><p>Wars are won by engineers. Ship code, ship memes, ship anything. The bunker has wifi.</p></article>
+        <article class="art reveal"><div class="art-top"><span class="num">VI</span><svg><use href="#i-drop"/></svg></div><h3>blood is the ink.</h3><p>Every splatter is a battle survived. No two pfps bleed the same, and that's the point.</p></article>
+        <article class="art wide reveal"><div class="art-top"><span class="num">VII</span><svg><use href="#i-eth"/></svg></div><div class="wide-txt"><h3>ethereum survives.</h3><p>Not because it's safe. Because we refuse to let it fall. This is the last article and the only one that matters.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAR LOG -->
+  <section class="section" id="warlog">
+    <div class="wrap log-grid">
+      <div class="reveal">
+        <div class="kicker red">Declassified</div>
+        <h2>The war <em>log.</em></h2>
+        <p class="muted">How the wartime pfp went from a four-word call on the timeline to a movement on Ethereum.</p>
+        <div class="ranks">
+          <div class="kicker">Chain of command</div>
+          <ol>
+            <li><b>recruit</b><span>visited the forge</span></li>
+            <li><b>private</b><span>changed the pfp</span></li>
+            <li><b>corporal</b><span>posted the draft card</span></li>
+            <li><b>sergeant</b><span>brought three recruits</span></li>
+            <li><b>lieutenant</b><span>held through a -50% day</span></li>
+            <li><b>captain</b><span>made the memes everyone stole</span></li>
+            <li><b>general</b><span>never sold. ever.</span></li>
+          </ol>
+        </div>
+      </div>
+      <ol class="timeline reveal">
+        <li><span class="t-date">05 DEC 2026</span><h3>the call</h3><p>Four words land on the timeline: <strong>put on the wartime pfp.</strong></p></li>
+        <li><span class="t-date">05 DEC 2026</span><h3>the echo</h3><p>"You heard the man. Put on the wartime pfp." The timeline starts bleeding.</p></li>
+        <li><span class="t-date">13 DEC 2026</span><h3>the founder's word</h3><p>Ethereum's founder says it out loud: <strong>"and I am not selling."</strong> That's what wartime means: you don't leave the line when the shelling starts.</p></li>
+        <li><span class="t-date">13 DEC 2026</span><h3>first shot</h3><p>The $WARTIME / WETH line opens on Uniswap.</p></li>
+        <li><span class="t-date">13 DEC 2026</span><h3>the forge opens</h3><p>The wartime pfp forge goes live. Anyone can bleed their pfp.</p></li>
+        <li class="now"><span class="t-date">NOW</span><h3>your move</h3><p>Put on the wartime pfp. Get your draft card. Hold the line.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- TOKEN -->
+  <section class="section alt" id="token">
+    <div class="wrap token-grid">
+      <div class="reveal">
+        <div class="kicker red">Dog tags</div>
+        <h2>Token <em>intel.</em></h2>
+        <p class="muted">Verified on-chain basics for $WARTIME on Ethereum. Always check the contract address before you swap.</p>
+        <div class="cta-row">
+          <a class="btn btn-ghost" data-scan href="#"><svg><use href="#i-scan"/></svg><span>View on Etherscan</span></a>
+          <a class="btn btn-ghost" data-chart href="#"><svg><use href="#i-chart"/></svg><span>Dexscreener</span></a>
+        </div>
+      </div>
+      <dl class="token-card reveal">
+        <div><dt>Name</dt><dd>WarTime</dd></div>
+        <div><dt>Ticker</dt><dd>$WARTIME</dd></div>
+        <div><dt>Chain</dt><dd><svg class="eth-mini"><use href="#i-eth"/></svg>Ethereum</dd></div>
+        <div><dt>Standard</dt><dd>ERC-20</dd></div>
+        <div><dt>Total Supply</dt><dd>1,000,000,000</dd></div>
+        <div><dt>DEX</dt><dd><svg class="uni-mini"><use href="#i-uni"/></svg>Uniswap</dd></div>
+        <div class="full"><dt>Contract</dt><dd class="mono" data-ca-mirror></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- HOW TO BUY -->
+  <section class="section" id="buy">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div class="kicker red">Enlistment</div>
+        <h2>How to <em>buy.</em></h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal"><span class="s-num">01</span><svg class="s-ic"><use href="#i-wallet"/></svg><h3>Get a wallet</h3><p>Rabby, MetaMask or any Ethereum wallet. Write the seed phrase on paper and tell no one.</p></div>
+        <div class="step reveal"><span class="s-num">02</span><svg class="s-ic"><use href="#i-eth"/></svg><h3>Load ETH</h3><p>Buy ETH on an exchange and send it to your wallet on Ethereum mainnet.</p></div>
+        <div class="step reveal"><span class="s-num">03</span><svg class="s-ic"><use href="#i-swap"/></svg><h3>Swap for $WARTIME</h3><p>Open Uniswap, paste the contract address and swap. Check the address every time.</p></div>
+        <div class="step reveal"><span class="s-num">04</span><svg class="s-ic"><use href="#i-helmet"/></svg><h3>Wear the colors</h3><p>Put on the wartime pfp, post your draft card, hold the line.</p></div>
+      </div>
+
+      <div class="buy-ca reveal">
+        <div>
+          <div class="ca-label"><svg class="eth-mini"><use href="#i-eth"/></svg>OFFICIAL CONTRACT</div>
+          <code data-ca-mirror></code>
+        </div>
+        <div class="buy-actions">
+          <button class="copy" type="button"><svg class="ic-copy"><use href="#i-copy"/></svg><svg class="ic-ok"><use href="#i-check"/></svg><span>Copy</span></button>
+          <a class="btn btn-red" data-buy href="#"><svg><use href="#i-uni"/></svg><span>Buy on Uniswap</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-in">
+    <div class="brand"><img src="assets/img/mascot.webp" alt="" width="44" height="44"><span>wartime</span><svg class="eth-mini"><use href="#i-eth"/></svg></div>
+    <p class="foot-tag">peacetime is over. put on the wartime pfp.</p>
+    <div class="foot-links">
+      <a data-buy href="#">Buy</a>
+      <a data-chart href="#">Chart</a>
+      <a data-scan href="#">Etherscan</a>
+      <span data-socials-wrap hidden>
+        <a class="social" data-social="x" hidden>X</a>
+        <a class="social" data-social="telegram" hidden>Telegram</a>
+      </span>
+    </div>
+    <p class="disc">$WARTIME is a meme token on Ethereum with no intrinsic value or expectation of financial return. Not financial advice.</p>
+    <p class="copyr">&copy; <span id="year">2026</span> wartime. Built on Ethereum.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="main.js"></script>
+</body>
+</html>
